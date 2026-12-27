@@ -1,0 +1,23 @@
+[package]
+name = "dasta-excel-inspector"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89"
+description = "Inspect XLSX exports in memory for explicitly hidden worksheets, rows and columns before delivery"
+license = "Apache-2.0"
+repository = "https://github.com/DASTA-GmbH/excel-inspector-rust"
+homepage = "https://www.dasta-gmbh.de/en/insights/excel-inspector-rust/"
+readme = "README.md"
+keywords = ["xlsx", "spreadsheet", "excel", "inspection", "export"]
+categories = ["parser-implementations"]
+include = ["src/**", "examples/**", "tests/**", "README.md", "LICENSE", "Cargo.toml", "Cargo.lock"]
+
+[dependencies]
+roxmltree = "0.21.3"
+zip = { version = "9.10.1", default-features = false, features = ["deflate-flate2-zlib-rs"] }
+
+[dev-dependencies]
+rust_xlsxwriter = "0.107.0"
+
+[package.metadata.docs.rs]
+targets = ["x86_64-unknown-linux-gnu"]
